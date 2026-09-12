@@ -1,8 +1,4 @@
 # ikaro
-sobre min
-<h1 align="left">Olá 👋 Tudo bem?</h1>
-
-###
 
 <p align="left"></p>
 
@@ -12,7 +8,29 @@ sobre min
 
 ###
 
-<p align="left">Meu nome é Ikaru Samuel e sou estudante de programação. Tenho conhecimento basico.</p>
+<p align="left">
+
+Sou estudante de programação e desenvolvedor em formação, com experiência prática na criação de pequenos projetos e aplicações.
+
+Tenho conhecimentos em **Java, lógica de programação, Programação Orientada a Objetos (POO), JavaFX, Maven, Git e GitHub**, além de estar constantemente estudando e desenvolvendo novos projetos para aprimorar minhas habilidades.
+
+Já desenvolvi projetos como **sistemas desktop, jogos em Java/JavaFX e aplicações com banco de dados**, buscando sempre transformar o conhecimento adquirido nos estudos em projetos práticos.
+
+### 🚀 Sobre mim
+
+* 🎓 Estudante de programação
+* 💻 Desenvolvedor em formação
+* ☕ Foco principal em Java
+* 🎮 Experiência com desenvolvimento de jogos usando JavaFX
+* 🖥️ Desenvolvimento de aplicações desktop
+* 🗄️ Conhecimentos em banco de dados e MySQL
+* 🔧 Uso de Git e GitHub para versionamento
+* 📚 Sempre estudando e aprendendo novas tecnologias
+
+### 🎯 Objetivo
+
+Meu objetivo é continuar evoluindo como desenvolvedor, adquirir experiência profissional e desenvolver projetos cada vez mais completos, buscando sempre melhorar minha lógica, organização de código e conhecimento em desenvolvimento de software.
+.</p>
 
 ###
 
